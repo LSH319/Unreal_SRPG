@@ -1,0 +1,34 @@
+Binaries
+DerivedDataCache
+Intermediate
+Saved
+Build
+Content/StarterContent
+
+.vscode
+.vs
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.DotSettings.user
+
+Assets
+__ExternalActors__
+__ExternalObjects__
+
+###################################
+# JetBrains Rider Generated Files #
+###################################
+# Cache Directory
+.idea
+
+# Solution and Project Files
+*.sln
+*.csproj
+*.sln.DotSettings
+*.sln.DotSettings.user
